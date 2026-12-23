@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Ahmad Sajjad</title>
+  <meta name="description" content="Three projects with case studies.">
+  <link rel="icon" href="images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark"; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Ahmad Sajjad</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="career.html">Career</a></li><li><a href="skills.html">Skills</a></li><li><a href="education.html">Education</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="journal.html">Journal</a></li><li><a href="resume.html">Resume</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button type="button" id="theme-button" aria-pressed="true">Light mode</button>
+  </div>
+</header>
+<main id="main" class="wrap page"><h1>Projects</h1>
+<div class="filters" role="group" aria-label="Filter projects by technology"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="html-css" aria-pressed="false">HTML/CSS</button><button type="button" data-filter="javascript" aria-pressed="false">JavaScript</button><button type="button" data-filter="python" aria-pressed="false">Python</button><button type="button" data-filter="cpp" aria-pressed="false">C++</button><button type="button" data-filter="sql" aria-pressed="false">SQL</button></div>
+<p id="filter-status" role="status" class="meta">Showing 3 projects.</p>
+<p id="no-projects" class="note" hidden>No projects use this technology yet. <button type="button" class="link" id="reset-filter">Show all projects</button></p>
+<div class="work"><article class="card" data-tags="javascript html-css">
+  <img src="images/campaign.png" alt="Dashboard showing totals and engagement rate bars for four social media platforms" width="640" height="400" loading="lazy">
+  <div class="card-body"><h3>Social Media Campaign Dashboard</h3><p>Compares clicks, engagement and cost across platforms from a CSV file.</p>
+  <p class="meta">Technologies: HTML, CSS, JavaScript<br>Status: Completed (practice, sample data)</p>
+  <a class="btn" href="projects/campaign-case-study.html">View details<span class="sr-only"> of Social Media Campaign Dashboard</span></a></div>
+</article>
+<article class="card" data-tags="python">
+  <img src="images/marks.png" alt="Bar charts of average mark by subject and number of students per grade" width="640" height="400" loading="lazy">
+  <div class="card-body"><h3>Student Marks Analyzer</h3><p>Cleans a marks file, calculates averages and grades, and draws summary charts.</p>
+  <p class="meta">Technologies: Python, pandas, Matplotlib<br>Status: Completed (practice, sample data)</p>
+  <a class="btn" href="projects/marks-case-study.html">View details<span class="sr-only"> of Student Marks Analyzer</span></a></div>
+</article>
+<article class="card" data-tags="cpp">
+  <img src="images/land.png" alt="Terminal output of the land management system: two records added and listed" width="640" height="400" loading="lazy">
+  <div class="card-body"><h3>Land Management System</h3><p>Adds, searches, updates and deletes plot records, saved in a file.</p>
+  <p class="meta">Technologies: C++<br>Status: Completed (rebuilt version of my coursework idea)</p>
+  <a class="btn" href="projects/land-case-study.html">View details<span class="sr-only"> of Land Management System</span></a></div>
+</article>
+</div></main><footer class="site-footer"><div class="wrap">
+  <p><strong>Ahmad Sajjad</strong>, BS Computer Science student, Lahore.</p>
+  <p><a href="mailto:mian.ahmad6547@gmail.com">mian.ahmad6547@gmail.com</a> | <a href="https://github.com/AhmadChaudhary1" target="_blank" rel="noopener noreferrer">GitHub profile (opens in a new tab)</a></p>
+  <p>&copy; 2026 Ahmad Sajjad. Built with HTML, CSS and JavaScript.</p>
+</div></footer>
+<a id="to-top" href="#main" hidden>Back to top</a>
+<script src="script.js"></script>
+</body>
+</html>

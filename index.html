@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aspiring Data Analyst | Ahmad Sajjad</title>
+  <meta name="description" content="Portfolio of Ahmad Sajjad, a computer science student in Lahore working towards a data analyst career.">
+  <link rel="icon" href="images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark"; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Ahmad Sajjad</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="career.html">Career</a></li><li><a href="skills.html">Skills</a></li><li><a href="education.html">Education</a></li><li><a href="projects.html">Projects</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="journal.html">Journal</a></li><li><a href="resume.html">Resume</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button type="button" id="theme-button" aria-pressed="true">Light mode</button>
+  </div>
+</header>
+<main id="main" class="wrap page">
+<div class="hero">
+  <div>
+    <h1>Ahmad Sajjad</h1>
+    <p class="role">Aspiring data analyst</p>
+    <p>I study computer science at UMT in Lahore. I am interested in data, charts and the numbers behind social media campaigns.</p>
+    <p class="actions"><a class="btn" href="projects.html">View my projects</a><a href="contact.html">Contact me</a><a href="resume/Ahmad-Sajjad-Resume.pdf" download>Download resume</a></p>
+  </div>
+  <div>
+    <h2>My skills by level</h2>
+    <div class="chart" id="level-chart"><button type="button" data-level="1" aria-pressed="false"><b>9</b><i style="height:126px"></i><span>Foundational understanding</span></button><button type="button" data-level="2" aria-pressed="false"><b>2</b><i style="height:28px"></i><span>Practiced in coursework</span></button><button type="button" data-level="3" aria-pressed="false"><b>0</b><i style="height:0px"></i><span>Applied independently in a project</span></button></div>
+    <p id="level-list" role="status">Click a bar to see the skills. Bars count skills, not percentages.</p>
+    <script type="application/json" id="level-data">{"1": ["Python", "MATLAB", "JavaScript", "HTML", "CSS", "GitHub", "Social media marketing (certified)", "Explaining results in simple words", "Teamwork"], "2": ["C++", "Breaking a problem into steps"], "3": []}</script>
+  </div>
+</div>
+<h2>Featured projects</h2><ul class="featured"><li><a href="projects/campaign-case-study.html">Social Media Campaign Dashboard</a><span>Compares clicks, engagement and cost across platforms from a CSV file.</span></li><li><a href="projects/marks-case-study.html">Student Marks Analyzer</a><span>Cleans a marks file, calculates averages and grades, and draws summary charts.</span></li><li><a href="projects/land-case-study.html">Land Management System</a><span>Adds, searches, updates and deletes plot records, saved in a file.</span></li></ul></main><footer class="site-footer"><div class="wrap">
+  <p><strong>Ahmad Sajjad</strong>, BS Computer Science student, Lahore.</p>
+  <p><a href="mailto:mian.ahmad6547@gmail.com">mian.ahmad6547@gmail.com</a> | <a href="https://github.com/AhmadChaudhary1" target="_blank" rel="noopener noreferrer">GitHub profile (opens in a new tab)</a></p>
+  <p>&copy; 2026 Ahmad Sajjad. Built with HTML, CSS and JavaScript.</p>
+</div></footer>
+<a id="to-top" href="#main" hidden>Back to top</a>
+<script src="script.js"></script>
+</body>
+</html>
